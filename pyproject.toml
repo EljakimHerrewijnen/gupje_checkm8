@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gupje_checkm8"
+version = "0.1.0"
+description = "Debug the boot of a checkm8 iPhone with Gupje"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "ghidra_assistant @ git+https://github.com/EljakimHerrewijnen/ghidra_assistant.git",
+    "pyusb>=1.3",
+]
+
+[project.scripts]
+gupje-checkm8 = "gupje_checkm8.continue_boot:main"
+gupje-checkm8-rom = "gupje_checkm8.run_gupje:main"
+
+[tool.setuptools]
+packages = ["gupje_checkm8", "gupje_checkm8.host"]
+package-dir = { "gupje_checkm8" = "." }
+
+[tool.setuptools.package-data]
+gupje_checkm8 = ["dwc2_ep0_transport.h", "shellcode/*.bin", "socs/*/device.h"]

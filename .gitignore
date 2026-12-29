@@ -1,0 +1,40 @@
+# Local research
+/llm_tools/
+/docs/
+/.venv/
+AGENTS.md
+CLAUDE.md
+.claude/
+.crush/
+.vscode/
+
+# Firmware and keys: never publish
+/images/
+*.dec
+*.im4p
+*.img4
+*.ipsw
+keys.json
+
+# Other targets and our own lab setup
+/socs/t8010/
+/Makefile
+/host/constants.py
+/host/usbexec.py
+/host/gupje_iphone7.py
+/host/checkm8_a10.py
+/host/checkm8_arm64.py
+/host/reset_board.py
+/iphone_disk.py
+
+# Not used by the scripts
+/socs/s8000/*.md
+/socs/s8000/gupje_handler.*
+
+# Generated
+/bin/
+/build/
+*.egg-info/
+__pycache__/
+*.log
+usb_log.txt
